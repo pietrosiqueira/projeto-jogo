@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Meteor Escape</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Meteor Escape</h1>
+  <button onclick="toggleTheme()">Escuro/Claro</button>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>Meteor Escape</h2>
+    <p>
+      Desvie de meteoros, sobreviva ao caos espacial e teste seus reflexos
+      em um desafio intenso e viciante.
+    </p>
+    <button onclick="document.querySelector('.game-area').scrollIntoView()">
+      Jogar Agora
+    </button>
+  </div>
+</section>
+
+<section class="card">
+  <h2>🌌 Sobre o Jogo</h2>
+  <p>O meteor Escape é um jogo de comandos simples mas muito divertido para quem gosta de jogos em 2D nesse estilo. Ele é o jogo perfeito para quem gosta de competir com amigos e bater seus recordes.</p>
+  <img src="unnamed.jpg">
+</section>
+
+<section class="card">
+  <h2>👤 Persona do jogador:</h2>
+  <p>Lucas tem 16 anos e atualmente está estudando no segundo ano do ensino médio. Lucas sempre gostou de jogos de espaço de comando simples mas que são desafiadores.</p>
+  <img src="imagem.png">
+</section>
+
+<section class="card">
+  <h2>🎮 Jogar</h2>
+  <div class="game-area">
+    <iframe src="jogo/index.html"></iframe>
+  </div>
+</section>
+
+<section class="card">
+  <h2>💬 Feedback</h2>
+  <input type="text" placeholder="Seu nome">
+  <textarea placeholder="Seu feedback..."></textarea>
+  <button onclick="enviarFeedback()">Enviar</button>
+</section>
+
+<footer>
+  <p>© 2026 Meteor Escape</p>
+</footer>
+
+<script>
+  function toggleTheme() {
+    document.body.classList.toggle("light");
+  }
+
+  function enviarFeedback() {
+    alert("Feedback enviado!");
+  }
+</script>
+
+</body>
+</html>
+
